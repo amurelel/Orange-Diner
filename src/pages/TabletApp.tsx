@@ -92,26 +92,31 @@ export default function TabletApp() {
   const total = getTotal();
 
   return (
-    <div className="flex bg-[#FFF5E6] min-h-screen font-sans text-[#2D3436]">
+    <div className="flex flex-col md:flex-row bg-[#FFF5E6] min-h-screen font-sans text-[#2D3436]">
       {/* Sidebar Navigation */}
-      <aside className="w-64 bg-white border-r border-orange-500/20 shadow-sm flex flex-col h-screen sticky top-0">
-        <div className="p-6 pb-2">
-          <Link to="/" className="inline-flex items-center gap-2 text-sm font-medium text-orange-600 hover:text-orange-700 bg-orange-50 px-3 py-1.5 rounded-lg mb-4 transition-colors">
-            <ArrowLeft size={16} /> Volver al Inicio
+      <aside className="w-full md:w-64 bg-white border-b md:border-r border-orange-500/20 shadow-sm flex flex-col md:h-screen sticky top-0 z-20">
+        <div className="p-4 md:p-6 pb-2 flex justify-between items-center md:block">
+          <div>
+            <Link to="/" className="hidden md:inline-flex items-center gap-2 text-sm font-medium text-orange-600 hover:text-orange-700 bg-orange-50 px-3 py-1.5 rounded-lg mb-4 transition-colors">
+              <ArrowLeft size={16} /> Volver al Inicio
+            </Link>
+            <h1 className="text-xl md:text-2xl font-bold font-heading text-[#FF8C00]">Orange Diner</h1>
+            <p className="text-xs md:text-sm opacity-60">Mesa {tableId}</p>
+          </div>
+          <Link to="/" className="md:hidden flex items-center justify-center p-2 bg-orange-50 text-orange-600 rounded-lg">
+            <ArrowLeft size={20} />
           </Link>
-          <h1 className="text-2xl font-bold font-heading text-[#FF8C00]">Orange Diner</h1>
-          <p className="text-sm opacity-60">Mesa {tableId}</p>
         </div>
         
-        <nav className="flex-1 overflow-y-auto py-4 px-3 space-y-2">
+        <nav className="flex-1 overflow-x-auto md:overflow-y-auto py-2 md:py-4 px-3 flex md:flex-col space-x-2 md:space-x-0 md:space-y-2 whitespace-nowrap hide-scrollbar">
           {categories.map((category) => (
             <button
               key={category}
               onClick={() => scrollToCategory(category)}
-              className={`w-full text-left px-4 py-3 rounded-xl font-medium transition-colors ${
+              className={`text-left px-4 py-2 md:py-3 rounded-xl font-medium transition-colors md:w-full flex-shrink-0 ${
                 activeCategory === category 
                   ? 'bg-[#FF8C00] text-white shadow-md' 
-                  : 'hover:bg-orange-50 text-slate-600'
+                  : 'hover:bg-orange-50 text-slate-600 bg-gray-50 md:bg-transparent'
               }`}
             >
               {category}
@@ -119,11 +124,11 @@ export default function TabletApp() {
           ))}
         </nav>
         
-        <div className="p-4 border-t border-gray-100 space-y-3">
+        <div className="p-3 md:p-4 border-t border-gray-100 flex md:flex-col gap-2 md:gap-3">
           {activeOrders.length > 0 && (
             <button 
               onClick={() => setIsTrackingOpen(true)}
-              className="w-full flex items-center justify-between gap-2 py-3 px-4 bg-orange-100 text-[#FF8C00] font-medium rounded-xl hover:bg-orange-200 transition-colors border border-orange-200"
+              className="flex-1 md:w-full flex items-center justify-between md:justify-between gap-2 py-2 md:py-3 px-3 md:px-4 bg-orange-100 text-[#FF8C00] font-medium rounded-xl hover:bg-orange-200 transition-colors border border-orange-200 text-sm md:text-base"
             >
               <div className="flex items-center gap-2">
                 <Clock size={20} />
@@ -133,17 +138,18 @@ export default function TabletApp() {
             </button>
           )}
 
-          <button className="w-full flex items-center justify-center gap-2 py-3 px-4 bg-gray-100 text-gray-700 font-medium rounded-xl hover:bg-gray-200 transition-colors">
-            <Bell size={20} />
-            <span>Llamar Camarero</span>
+          <button className="flex-1 md:w-full flex items-center justify-center gap-2 py-2 md:py-3 px-3 md:px-4 bg-gray-100 text-gray-700 font-medium rounded-xl hover:bg-gray-200 transition-colors text-sm md:text-base">
+            <Bell size={20} className="md:inline hidden" />
+            <Bell size={18} className="md:hidden inline" />
+            <span>Camarero</span>
           </button>
         </div>
       </aside>
 
       {/* Main Content Area */}
-      <main className="flex-1 h-screen overflow-y-auto pb-32 scroll-smooth">
-        <header className="sticky top-0 bg-[#FFF5E6]/90 backdrop-blur-md z-10 p-6 flex justify-between items-center shadow-sm">
-          <h2 className="text-2xl font-heading font-bold">{activeCategory || 'Menú'}</h2>
+      <main className="flex-1 md:h-screen md:overflow-y-auto pb-32 scroll-smooth">
+        <header className="sticky top-[130px] md:top-0 bg-[#FFF5E6]/90 backdrop-blur-md z-10 p-4 md:p-6 flex justify-between items-center shadow-sm">
+          <h2 className="text-xl md:text-2xl font-heading font-bold">{activeCategory || 'Menú'}</h2>
         </header>
 
         <div className="px-6 py-4 space-y-12">
@@ -217,10 +223,10 @@ export default function TabletApp() {
 
       {/* Floating Bottom Bar (Cart Summary) */}
       {items.length > 0 && !isCartOpen && (
-        <div className="fixed bottom-6 right-6 left-72 z-20 flex justify-center">
+        <div className="fixed bottom-6 right-4 left-4 md:right-6 md:left-72 z-20 flex justify-center">
           <div 
             onClick={() => setIsCartOpen(true)}
-            className="bg-[#2D3436] text-white px-6 py-4 rounded-full shadow-2xl flex items-center gap-6 w-full max-w-lg cursor-pointer hover:bg-gray-800 transition-colors transform hover:scale-[1.02] active:scale-[0.98]"
+            className="bg-[#2D3436] text-white px-5 py-3 md:px-6 md:py-4 rounded-full shadow-2xl flex items-center gap-4 md:gap-6 w-full max-w-lg cursor-pointer hover:bg-gray-800 transition-colors transform hover:scale-[1.02] active:scale-[0.98]"
           >
             <div className="relative">
               <ShoppingCart size={24} />

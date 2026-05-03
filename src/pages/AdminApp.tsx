@@ -36,43 +36,48 @@ export default function AdminApp() {
   const mesasActivas = new Set(orders.filter(o => o.estado !== 'entregado').map(o => o.mesa_id)).size;
 
   return (
-    <div className="min-h-screen bg-gray-50 flex font-sans">
+    <div className="min-h-screen bg-gray-50 flex flex-col md:flex-row font-sans">
       {/* Sidebar Admin */}
-      <aside className="w-64 bg-slate-900 text-white min-h-screen border-r border-slate-800 flex flex-col">
-        <div className="p-6">
-          <Link to="/" className="inline-flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg mb-6 transition-colors">
+      <aside className="w-full md:w-64 bg-slate-900 text-white md:min-h-screen border-b md:border-r border-slate-800 flex flex-col">
+        <div className="p-4 md:p-6 flex items-center justify-between md:block">
+          <div>
+            <h1 className="text-xl md:text-2xl font-bold font-heading text-[#FF8C00]">Orange Diner</h1>
+            <p className="text-slate-400 text-xs md:text-sm mt-1">Admin Dashboard</p>
+          </div>
+          <Link to="/" className="inline-flex md:hidden items-center p-2 bg-slate-800 rounded-lg text-slate-300">
+            <ArrowLeft size={20} />
+          </Link>
+          <Link to="/" className="hidden md:inline-flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg mb-6 transition-colors mt-4">
             <ArrowLeft size={16} /> Volver al Inicio
           </Link>
-          <h1 className="text-2xl font-bold font-heading text-[#FF8C00]">Orange Diner</h1>
-          <p className="text-slate-400 text-sm mt-1">Admin Dashboard</p>
         </div>
-        <nav className="flex-1 px-4 space-y-2 mt-4">
-          <button className="w-full flex items-center gap-3 bg-slate-800 text-white px-4 py-3 rounded-lg font-medium">
-            <BarChart3 size={20} className="text-[#FF8C00]"/> Métricas
+        <nav className="flex-1 px-4 pb-4 md:space-y-2 flex flex-row md:flex-col gap-2 overflow-x-auto hide-scrollbar">
+          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 bg-slate-800 text-white px-4 py-2 md:py-3 rounded-lg font-medium whitespace-nowrap">
+            <BarChart3 size={18} className="text-[#FF8C00] md:w-5 md:h-5"/> <span className="hidden sm:inline md:inline">Métricas</span>
           </button>
-          <button className="w-full flex items-center gap-3 text-slate-400 hover:text-white px-4 py-3 rounded-lg font-medium transition-colors">
-            <PackageSearch size={20} /> Inventario
+          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 text-slate-400 hover:text-white bg-slate-800/50 md:bg-transparent px-4 py-2 md:py-3 rounded-lg font-medium transition-colors whitespace-nowrap">
+            <PackageSearch size={18} className="md:w-5 md:h-5" /> <span className="hidden sm:inline md:inline">Inventario</span>
           </button>
         </nav>
       </aside>
 
       {/* Main Content */}
-      <main className="flex-1 p-8 overflow-y-auto">
+      <main className="flex-1 p-4 md:p-8 overflow-y-auto">
         <div className="max-w-6xl mx-auto space-y-8">
           
           {/* Header Row */}
-          <div className="flex justify-between items-end">
+          <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4">
             <div>
-              <h2 className="text-3xl font-bold font-heading text-slate-800">Panel de Control</h2>
-              <p className="text-slate-500 mt-1">Resumen de la operativa de hoy</p>
+              <h2 className="text-2xl md:text-3xl font-bold font-heading text-slate-800">Panel de Control</h2>
+              <p className="text-slate-500 mt-1 text-sm md:text-base">Resumen de la operativa de hoy</p>
             </div>
             
-            <div className="flex gap-4">
-              <Link to="/kitchen" target="_blank" className="flex items-center gap-2 bg-white border border-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-50 shadow-sm transition-colors text-sm font-bold">
-                <ExternalLink size={16} /> Abrir KDS (Cocina)
+            <div className="flex gap-2 md:gap-4 w-full sm:w-auto">
+              <Link to="/kitchen" target="_blank" className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-white border border-gray-200 text-gray-700 px-3 md:px-4 py-2 rounded-lg hover:bg-gray-50 shadow-sm transition-colors text-xs md:text-sm font-bold">
+                <ExternalLink size={16} /> <span className="hidden xs:inline">Abrir KDS</span><span className="xs:hidden">KDS</span>
               </Link>
-              <Link to="/mesa/1" target="_blank" className="flex items-center gap-2 bg-white border border-orange-200 text-[#FF8C00] px-4 py-2 rounded-lg hover:bg-orange-50 shadow-sm transition-colors text-sm font-bold">
-                <ExternalLink size={16} /> Abrir Mesa 1
+              <Link to="/mesa/1" target="_blank" className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-white border border-orange-200 text-[#FF8C00] px-3 md:px-4 py-2 rounded-lg hover:bg-orange-50 shadow-sm transition-colors text-xs md:text-sm font-bold">
+                <ExternalLink size={16} /> <span className="hidden xs:inline">Abrir Mesa</span><span className="xs:hidden">Mesa</span>
               </Link>
             </div>
           </div>

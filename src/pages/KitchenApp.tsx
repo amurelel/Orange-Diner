@@ -99,14 +99,14 @@ export default function KitchenApp() {
 
   return (
     <div className="min-h-screen bg-gray-100 flex flex-col font-sans">
-      <header className="bg-slate-800 text-white p-4 flex justify-between items-center shadow-md">
-        <div className="flex items-center gap-4">
+      <header className="bg-slate-800 text-white p-4 flex flex-col md:flex-row justify-between items-center shadow-md gap-4">
+        <div className="flex items-center gap-4 w-full md:w-auto">
           <Link to="/" className="p-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors flex items-center justify-center text-slate-300 hover:text-white" title="Volver al inicio">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
           </Link>
-          <h1 className="text-2xl font-bold font-heading text-[#FF8C00]">Monitor de Cocina (KDS)</h1>
+          <h1 className="text-xl md:text-2xl font-bold font-heading text-[#FF8C00]">Monitor de Cocina</h1>
         </div>
-        <div className="flex gap-6">
+        <div className="flex gap-4 md:gap-6 w-full md:w-auto justify-between md:justify-end overflow-x-auto whitespace-nowrap text-sm">
           <div className="flex items-center gap-2">
             <span className="w-4 h-4 rounded-full bg-green-500"></span>
             <span className="text-sm">En tiempo (&lt;8m)</span>
@@ -122,14 +122,14 @@ export default function KitchenApp() {
         </div>
       </header>
 
-      <main className="flex-1 p-6 overflow-hidden flex gap-6">
+      <main className="flex-1 p-4 md:p-6 overflow-y-auto lg:overflow-hidden flex flex-col lg:flex-row gap-6">
         {/* Column: Pedidos Entrantes / En Preparación */}
-        <section className="flex-[3] flex flex-col bg-gray-200/50 rounded-2xl p-4">
-          <h2 className="text-xl font-bold mb-4 flex items-center gap-2 text-slate-700">
+        <section className="flex-[3] flex flex-col bg-gray-200/50 rounded-2xl p-4 min-h-[400px]">
+          <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2 text-slate-700">
             <Flame className="text-[#FF8C00]" /> 
             Pedidos Activos ({activeOrders.length})
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 overflow-y-auto pr-2 content-start">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 lg:overflow-y-auto pr-0 lg:pr-2 content-start">
             {activeOrders.sort((a, b) => a.creado_at - b.creado_at).map(order => (
               <OrderCard key={order.id} order={order} updateOrderStatus={updateOrderStatus} now={now} />
             ))}
@@ -143,12 +143,12 @@ export default function KitchenApp() {
         </section>
 
         {/* Column: Pedidos Listos (Para recoger/entregar por camareros) */}
-        <section className="flex-[1] bg-white rounded-2xl p-4 shadow-sm border border-gray-200 flex flex-col">
-          <h2 className="text-xl font-bold mb-4 flex items-center gap-2 text-green-600">
+        <section className="flex-[1] bg-white rounded-2xl p-4 shadow-sm border border-gray-200 flex flex-col min-h-[300px]">
+          <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2 text-green-600">
             <CheckSquare /> 
             Listos para servir ({readyOrders.length})
           </h2>
-          <div className="flex-1 overflow-y-auto space-y-3 pr-2">
+          <div className="flex-1 lg:overflow-y-auto space-y-3 pr-0 lg:pr-2">
             {readyOrders.sort((a, b) => (b.finalizado_at || 0) - (a.finalizado_at || 0)).map(order => (
               <div key={order.id} className="bg-green-50 border border-green-200 rounded-lg p-3">
                 <div className="flex justify-between items-center mb-2">
