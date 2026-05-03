@@ -3,10 +3,13 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, Link } from 'react-router-dom';
 import TabletApp from './pages/TabletApp';
 import KitchenApp from './pages/KitchenApp';
 import AdminApp from './pages/AdminApp';
+import { useMenuStore } from './store/menuStore';
+import { useOrdersStore } from './store/ordersStore';
 
 function AppModeSelector() {
   return (
@@ -36,6 +39,17 @@ function AppModeSelector() {
 }
 
 export default function App() {
+  const fetchMenu = useMenuStore(state => state.fetchMenu);
+  const fetchOrders = useOrdersStore(state => state.fetchOrders);
+  const subscribeToOrders = useOrdersStore(state => state.subscribeToOrders);
+
+  useEffect(() => {
+    fetchMenu();
+    fetchOrders();
+    const unsubscribe = subscribeToOrders();
+    return () => unsubscribe();
+  }, [fetchMenu, fetchOrders, subscribeToOrders]);
+
   return (
     <BrowserRouter>
       <Routes>
