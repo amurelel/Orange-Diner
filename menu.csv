@@ -1,51 +1,60 @@
 id,categoria,nombre,descripcion,ingredientes,precio,alergenos,disponible
-1,Entrantes,Jamón Ibérico de Bellota,Jamón 100% ibérico cortado a cuchillo (80g),"Jamón ibérico, AOVE, picos",26.00,Gluten,TRUE
-2,Entrantes,Tabla de Quesos Nacionales,Selección de 4 quesos con membrillo y nueces,"Manchego, Idiazábal, Mahón, Cabrales",18.50,"Lácteos, Frutos de cáscara",TRUE
-3,Entrantes,Croquetas de Jamón (6 ud),Cremosas y crujientes siguiendo receta tradicional,"Leche, harina, jamón, huevo",12.00,"Gluten, Lácteos, Huevos",TRUE
-4,Entrantes,Croquetas de Boletus (6 ud),Sabor intenso a setas de temporada,"Leche, harina, boletus edulis",12.00,"Gluten, Lácteos",TRUE
-5,Entrantes,Bravas Orange,Patatas triple cocción con alioli cítrico y brava,"Patatas, ajo, naranja, pimentón",9.50,Huevos,TRUE
-6,Entrantes,Pulpo a la Brasa,Sobre crema de patata trufada y pimentón,"Pulpo, patata, aceite de trufa",22.50,"Moluscos, Lácteos",TRUE
-7,Entrantes,Calamares a la Romana,Anillas de calamar fresco con rebozado ligero,"Calamar, harina, limón",15.00,"Gluten, Moluscos",TRUE
-8,Entrantes,Gambas al Ajillo,Gamba blanca con ajos laminados y guindilla,"Gambas, ajo, guindilla, AOVE",16.50,Crustáceos,TRUE
-9,Entrantes,Ensaladilla Rusa Premium,Con ventresca de atún y regañás,"Patata, huevo, ventresca, mayonesa",11.00,"Huevos, Pescado, Gluten",TRUE
-10,Entrantes,Pimientos de Padrón,"Algunos pican y otros no, fritos con sal gorda","Pimientos, sal gorda",7.50,Ninguno,TRUE
-11,Cuchara,Gazpacho Andaluz,Sopa fría de tomate con toque de naranja,"Tomate, pepino, naranja, pimiento",7.00,Ninguno,TRUE
-12,Cuchara,Salmorejo Cordobés,Con virutas de jamón y huevo duro,"Tomate, pan, AOVE, jamón, huevo",8.50,"Gluten, Huevos",TRUE
-13,Cuchara,Fabada Asturiana,Receta tradicional con compango artesano,"Alubias, chorizo, morcilla, lacón",14.50,Ninguno,TRUE
-14,Cuchara,Crema de Calabaza y Naranja,Suave y sedosa con semillas de calabaza,"Calabaza, naranja, jengibre",7.50,Lácteos,TRUE
-15,Ensaladas,Ensalada de Tomate y Ventresca,Tomate rosa con ventresca de atún y cebolla,"Tomate, ventresca, cebolla roja",13.00,Pescado,TRUE
-16,Ensaladas,Ensalada de Queso de Cabra,"Mix de brotes, frutos secos y vinagreta de miel","Brotes, queso cabra, nueces, miel",12.50,"Lácteos, Frutos de cáscara",TRUE
-17,Arroces,Paella de Marisco,"Arroz bomba con gambas, calamar y mejillón","Arroz, gambas, calamar, mejillón",21.00,"Crustáceos, Moluscos",TRUE
-18,Arroces,Paella Valenciana,"Pollo, conejo y verdura de la huerta","Arroz, pollo, conejo, judía verde",19.50,Ninguno,TRUE
-19,Arroces,Arroz del Senyoret,"Todo pelado, listo para comer","Arroz, gambas, calamar, pescado",22.00,"Crustáceos, Pescado",TRUE
-20,Arroces,Arroz Negro,Con sepia y alioli de su tinta,"Arroz, sepia, tinta, ajo",20.00,"Moluscos, Huevos",TRUE
-21,Arroces,Fideuá de Gandía,Fideo fino con marisco y fondo de pescado,"Fideos, gambas, cigalas",19.00,"Gluten, Crustáceos",TRUE
-22,Arroces,Arroz de Verduras,De temporada con alcachofas y espárragos,"Arroz, alcachofas, espárragos",17.50,Ninguno,TRUE
-23,Carnes,Solomillo de Ternera,A la brasa con sal maldon y patatas,"Solomillo ternera, patata",24.50,Ninguno,TRUE
-24,Carnes,Entrecot de Vaca Madurada,350g de carne con 30 días de maduración,Lomo alto de vaca,22.00,Ninguno,TRUE
-25,Carnes,Chuletón de Ávila (1kg),"Ideal para compartir, a la piedra",Chuletón de ternera,58.00,Ninguno,TRUE
-26,Carnes,Carrilleras al Vino Tinto,Cocinadas a baja temperatura (12 horas),"Carrilleras cerdo, vino tinto",18.00,Sulfitos,TRUE
-27,Carnes,Cordero Lechal Asado,Pierna o paletilla con patatas panadera,"Cordero, patatas, ajo",26.00,Ninguno,TRUE
-28,Carnes,Cachopo Asturiano,Relleno de jamón y queso de oscos,"Ternera, jamón, queso, pan rallado",23.50,"Gluten, Lácteos, Huevos",TRUE
-29,Carnes,Secreto Ibérico,Con reducción de naranja y miel,"Cerdo ibérico, naranja, miel",19.00,Ninguno,TRUE
-30,Carnes,Hamburguesa Orange,"200g buey, queso manchego y cebolla naranja","Buey, manchego, brioche",16.00,"Gluten, Lácteos",TRUE
-31,Pescados,Lubina a la Sal,"Elaboración mínima 20 min, pieza entera","Lubina, sal marina",21.00,Pescado,TRUE
-32,Pescados,Merluza a la Pincho,A la plancha o en salsa verde,"Merluza, almejas, perejil",22.50,"Pescado, Moluscos",TRUE
-33,Pescados,Bacalao al Pil-Pil,Lomo confitado en emulsión de AOVE y ajo,"Bacalao, aceite, ajo",20.00,Pescado,TRUE
-34,Pescados,Salmón a la Naranja,Filete a la plancha con glaseado cítrico,"Salmón, naranja, soja",18.50,"Pescado, Soja",TRUE
-35,Pescados,Atún Rojo de Almadraba,Vuelta y vuelta con sésamo,"Atún rojo, sésamo, soja",26.00,"Pescado, Sésamo",TRUE
-36,Pescados,Rodaballo Salvaje,Al horno con refrito de ajos,"Rodaballo, ajos, guindilla",25.00,Pescado,TRUE
-37,Vegetariano,Lasaña de Verduras,Con bechamel ligera y queso gratinado,"Pasta, calabacín, berenjena, leche",14.00,"Gluten, Lácteos",TRUE
-38,Vegetariano,Berenjenas con Miel,Crujientes con miel de caña,"Berenjena, harina, miel",10.50,Gluten,TRUE
-39,Vegetariano,Parrillada de Verduras,De la huerta a la brasa con romesco,"Verduras variadas, salsa romesco",13.50,Frutos de cáscara,TRUE
-40,Infantiles,Fingers de Pollo Caseros,Pechuga de pollo empanada con patatas,"Pollo, pan rallado, patatas",9.00,"Gluten, Huevos",TRUE
-41,Postres,Tarta de Queso Fluida,"La especialidad de la casa, muy cremosa","Queso crema, huevos, azúcar",7.50,"Lácteos, Huevos",TRUE
-42,Postres,Torrija Caramelizada,Brioche empapado en leche con helado,"Pan brioche, leche, azúcar",8.00,"Gluten, Lácteos",TRUE
-43,Postres,Crema Catalana,Con azúcar quemado al momento,"Leche, yema huevo, canela",6.50,"Lácteos, Huevos",TRUE
-44,Postres,Coulant de Chocolate,Corazón fundido con helado de vainilla,"Chocolate, mantequilla, harina",7.00,"Gluten, Lácteos",TRUE
-45,Postres,Sorbete de Naranja y Cava,Refrescante y digestivo,"Naranja, cava, azúcar",6.00,Sulfitos,TRUE
-46,Bebidas,Vino Tinto (Copa),Rioja Crianza,Uva Tempranillo,4.00,Sulfitos,TRUE
-47,Bebidas,Vino Blanco (Copa),Albariño Rias Baixas,Uva Albariño,4.20,Sulfitos,TRUE
-48,Bebidas,Cerveza de Grifo,Caña 33cl Lager,"Agua, malta, lúpulo",3.00,Gluten,TRUE
-49,Bebidas,Refresco Orange,Zumo de naranja natural recién exprimido,Naranjas 100%,3.80,Ninguno,TRUE
-50,Bebidas,Café / Infusión,Café arábica 100% o selección de tés,Café o hierbas,2.20,Ninguno,TRUE
+1,Raciones y Tapas,Patatas bravas caseras,Patatas bravas caseras con salsa y alioli casero,"Patatas, salsa brava, alioli",9.50,Consultar,TRUE
+2,Raciones y Tapas,Sardinas a la plancha (10u),Sardinas a la plancha con salsa verde,"Sardinas, salsa verde",13.30,Pescado,TRUE
+3,Raciones y Tapas,Mejillones al vapor,Mejillones al vapor con salsa verde y limón,"Mejillones, salsa verde, limón",13.20,Moluscos,TRUE
+4,Raciones y Tapas,Chipirones (puntillas),Con alioli de ajo negro,"Chipirones, alioli de ajo negro",13.70,Moluscos,TRUE
+5,Raciones y Tapas,Calamares andaluza,Con alioli de ajo negro,"Calamares, alioli de ajo negro",13.90,Moluscos,TRUE
+6,Raciones y Tapas,Langostinos torpedo 6u,"Tempurizados con salsa sweet chili y sal de escamas","Langostinos, tempura, salsa sweet chili, sal",15.00,Crustáceos,TRUE
+7,Raciones y Tapas,Zamburiñas 6u a la plancha,Con salsa verde,"Zamburiñas, salsa verde",16.00,Moluscos,TRUE
+8,Raciones y Tapas,Gambones 8u a la plancha,"Con salsa verde y sal de escamas","Gambones, salsa verde, sal",17.00,Crustáceos,TRUE
+9,Raciones y Tapas,Tellinas a la plancha,Con salsa verde y limón,"Tellinas, salsa verde, limón",19.70,Moluscos,TRUE
+10,Raciones y Tapas,Pulpo a la plancha,"Con boniato frito, pimentón de la vera, sal de escamas y AOVE","Pulpo, boniato, pimentón, AOVE",17.80,Moluscos,TRUE
+11,Raciones y Tapas,Fingers de pollo,Con salsa miel y mostaza,"Pollo, miel, mostaza",13.10,Consultar,TRUE
+12,Raciones y Tapas,Huevos rotos con setas,"Con tartufata, AOVE y sal de escamas","Huevos, setas, tartufata, AOVE",14.60,Huevos,TRUE
+13,Raciones y Tapas,Huevo rotos Ventdesal,"Con tartufata, jamón de cebo ibérico y AOVE","Huevos, jamón ibérico, tartufata, AOVE",23.50,Huevos,TRUE
+14,Arroces,Paella o fideuá de mariscos,Con marisco variado,"Arroz, fideuá, marisco",18.00,Consultar,TRUE
+15,Arroces,Arroz negro,Con tinta de sepia y marisco pelado,"Arroz, sepia, marisco",18.50,Moluscos,TRUE
+16,Arroces,Arroz del Señoret,Con marisco pelado,"Arroz, marisco",18.50,Consultar,TRUE
+17,Arroces,Arroz Ventdesal,Meloso de cangrejo y langostinos,"Arroz, cangrejo, langostinos",20.50,Crustáceos,TRUE
+18,Arroces,Arroz meloso de bogavante,Con mejillones y langostinos,"Arroz, bogavante, mejillones, langostinos",25.50,Consultar,TRUE
+19,Arroces,Arroz de mareas,Con zamburiñas y pulpo,"Arroz, zamburiñas, pulpo",23.50,Moluscos,TRUE
+20,Arroces,Arroz de conchas,"Con zamburiñas, navajas y mejillones","Arroz, zamburiñas, navajas, mejillones",21.50,Moluscos,TRUE
+21,Arroces,Paella valenciana,"Con pollo, conejo, alcachofas, judía verde y garrofón","Arroz, pollo, conejo, alcachofas, judía, garrofón",18.00,Consultar,TRUE
+22,Arroces,Arroz ibérico,"Con costilla de cerdo y alcachofas, coronado con torrezno de Soria","Arroz, costilla, alcachofas, torrezno",22.00,Consultar,TRUE
+23,Arroces,Paella de verduras,Con verduras variadas,"Arroz, verduras",18.00,Consultar,TRUE
+24,Ensaladas y Fríos,Gildas 5u,Con crema de aceituna y piparra,"Gildas, aceituna, piparra",12.00,Consultar,TRUE
+25,Ensaladas y Fríos,Ensalada de burrata,"Brotes tiernos, tomates cherry, maíz, aceitunas negras, AOVE con pesto y balsámico","Burrata, brotes, tomate, maíz, aceitunas, AOVE, pesto, balsámico",13.20,Lácteos,TRUE
+26,Ensaladas y Fríos,Ensalada de queso de cabra,"Naranja fresca, brotes tiernos, tomates cherry, maíz, aceitunas negras, AOVE y balsámico","Queso cabra, naranja, brotes, tomate, maíz, aceitunas, AOVE, balsámico",13.20,Lácteos,TRUE
+27,Ensaladas y Fríos,Jamón de cebo ibérico,Con pan con tomate,"Jamón ibérico, pan, tomate",21.00,Consultar,TRUE
+28,Ensaladas y Fríos,Selección de quesos,Con pan con tomate,"Quesos, pan, tomate",17.00,Lácteos,TRUE
+29,Ensaladas y Fríos,Jamón de cebo ibérico y queso,Con pan con tomate,"Jamón ibérico, queso, pan, tomate",25.00,Lácteos,TRUE
+30,Pizzas,Margarita,Con albahaca fresca,"Tomate, mozzarella, albahaca",12.50,Lácteos,TRUE
+31,Pizzas,Margarita pesto,Con albahaca fresca y pesto,"Tomate, mozzarella, albahaca, pesto",13.40,Lácteos,TRUE
+32,Pizzas,Cuatro quesos,"Con mozzarella, emmental, gouda y roquefort","Tomate, mozzarella, emmental, gouda, roquefort",14.70,Lácteos,TRUE
+33,Pizzas,Vegetariana,"Con berenjena, calabacín, champiñones, cebolla y aceitunas negras","Tomate, mozzarella, berenjena, calabacín, champiñones, cebolla, aceitunas",13.90,Lácteos,TRUE
+34,Pizzas,Marinera,Con gambas peladas y anchoas,"Tomate, mozzarella, gambas, anchoas",16.50,Lácteos,TRUE
+35,Pizzas,Caprichosa,Con jamón york y champiñones,"Tomate, mozzarella, jamón york, champiñones",14.70,Lácteos,TRUE
+36,Pizzas,Hawaiana,Con jamón york y piña,"Tomate, mozzarella, jamón york, piña",14.70,Lácteos,TRUE
+37,Pizzas,Carnívora,"Con jamón york, bacon y pepperoni","Tomate, mozzarella, jamón york, bacon, pepperoni",15.90,Lácteos,TRUE
+38,Pizzas,Pizza Ventdesal,"Con bacon, huevo y salsa de trufa","Tomate, mozzarella, bacon, huevo, salsa trufa",15.90,Lácteos,TRUE
+39,Plancha,Sepia con salsa verde,"Tostada con alioli y boniato frito","Sepia, salsa verde, alioli, boniato",17.40,Moluscos,TRUE
+40,Plancha,Filete de salmón,"Con AOVE, un toque de salsa teriyaki, sésamo y boniato frito","Salmón, AOVE, teriyaki, sésamo, boniato",17.90,Pescado,TRUE
+41,Plancha,Lubina con gambones,"Con AOVE, un toque de salsa de eneldo y boniato frito","Lubina, gambones, AOVE, salsa eneldo, boniato",19.90,Pescado,TRUE
+42,Plancha,Entrecot de ternera 300g,Con patatas y pimientos del padrón,"Entrecot, patatas, pimientos",24.50,Consultar,TRUE
+43,Plancha,Solomillo de ternera 250g,Con patatas y pimientos del padrón,"Solomillo, patatas, pimientos",29.00,Consultar,TRUE
+44,Plancha,Hamburguesa Ventdesal,"De ternera o pollo crispy con doble de bacon, cheddar y salsa de trufa, acompañada de patatas","Carne, bacon, cheddar, salsa trufa, patatas",16.70,Consultar,TRUE
+45,Plancha,Hamburguesa Vegetariana,"Con lechuga, tomate y mayonesa acompañada de patatas","Hamburguesa vegetariana, lechuga, tomate, mayonesa, patatas",14.70,Consultar,TRUE
+46,Especiales,Mariscada Ventdesal,"Con botella de vino blanco o de cava, 1 bogavante, 2 sepias, 6 zamburiñas, 8 navajas, 4 langostinos, 4 gambones y mejillones","Bogavante, sepia, zamburiñas, navajas, langostinos, gambones, mejillones",85.00,Consultar,TRUE
+47,Especiales,Parrillada,"1 sepia, 1 lubina, 1 lomo de salmón, 2 zamburiñas, 4 gambones, 8 navajas y mejillones","Sepia, lubina, salmón, zamburiñas, gambones, navajas, mejillones",61.00,Consultar,TRUE
+48,Especiales,Fritura,"2 sepias, calamares, chipirones, 4 gambones y 4 langostinos","Sepia, calamares, chipirones, gambones, langostinos",48.00,Consultar,TRUE
+49,Complementos,Ración de pan,Ración de pan,Pan,2.50,Gluten,TRUE
+50,Complementos,Pan tostado con tomate,Pan tostado con tomate,"Pan, tomate",5.00,Gluten,TRUE
+51,Complementos,Pan tostado con alioli,Pan tostado con alioli,"Pan, alioli",5.00,Gluten,TRUE
+52,Complementos,Tarrina de salsa,Tarrina de salsa,Salsa,1.50,Consultar,TRUE
+53,Postres,Torrija,Torrija,Torrija,8.40,Consultar,TRUE
+54,Postres,Coulant de chocolate,Coulant de chocolate,Chocolate,7.80,Consultar,TRUE
+55,Postres,Brownie de chocolate,Brownie de chocolate,Chocolate,7.80,Consultar,TRUE
+56,Postres,Tarta cheescake lotus,Tarta cheescake lotus,"Queso, galleta",7.80,Lácteos,TRUE
+57,Postres,Tarta de requesón y pera,Tarta de requesón y pera,"Requesón, pera",7.80,Lácteos,TRUE
+58,Postres,Vasito de tiramisú SIN GLUTEN,Vasito de tiramisú SIN GLUTEN,Tiramisú,7.00,Consultar,TRUE
+59,Postres,Helado de vainilla o chocolate,3€/bola,Helado,3.00,Lácteos,TRUE

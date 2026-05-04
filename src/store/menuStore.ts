@@ -25,7 +25,7 @@ export const useMenuStore = create<MenuStore>((set, get) => ({
         imagen_url,
         alergenos,
         disponible,
-        categorias ( nombre )
+        categorias ( nombre, orden )
       `)
       .order('nombre');
       
@@ -36,7 +36,7 @@ export const useMenuStore = create<MenuStore>((set, get) => ({
     }
     
     if (data) {
-      const formattedMenu: Product[] = data.map((p: any) => ({
+      const formattedMenu: (Product & { categoriaOrden?: number })[] = data.map((p: any) => ({
         id: p.id,
         nombre: p.nombre,
         descripcion: p.descripcion,
@@ -45,8 +45,15 @@ export const useMenuStore = create<MenuStore>((set, get) => ({
         imagen_url: p.imagen_url,
         alergenos: p.alergenos,
         disponible: p.disponible,
-        categoria: p.categorias?.nombre || 'General'
+        categoria: p.categorias?.nombre || 'General',
+        categoriaOrden: p.categorias?.orden ?? 999
       }));
+      // Sort by category order, then by name within category
+      formattedMenu.sort((a, b) => {
+        const orderDiff = (a.categoriaOrden ?? 999) - (b.categoriaOrden ?? 999);
+        if (orderDiff !== 0) return orderDiff;
+        return a.nombre.localeCompare(b.nombre);
+      });
       set({ menu: formattedMenu, isLoading: false });
     }
   },
