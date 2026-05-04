@@ -38,24 +38,24 @@ export default function AdminApp() {
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col md:flex-row font-sans">
       {/* Sidebar Admin */}
-      <aside className="w-full md:w-64 bg-slate-900 text-white md:min-h-screen border-b md:border-r border-slate-800 flex flex-col">
+      <aside className="w-full md:w-64 bg-[#4a5a49] text-white md:min-h-screen border-b md:border-r border-[#3a4a39] flex flex-col">
         <div className="p-4 md:p-6 flex items-center justify-between md:block">
           <div>
-            <h1 className="text-xl md:text-2xl font-bold font-heading text-[#FF8C00]">Orange Diner</h1>
-            <p className="text-slate-400 text-xs md:text-sm mt-1">Admin Dashboard</p>
+            <h1 className="text-xl md:text-2xl font-bold font-heading text-[#c5a55a]">VentdeSal</h1>
+            <p className="text-white/50 text-xs md:text-sm mt-1">Admin Dashboard</p>
           </div>
-          <Link to="/" className="inline-flex md:hidden items-center p-2 bg-slate-800 rounded-lg text-slate-300">
+          <Link to="/" className="inline-flex md:hidden items-center p-2 bg-[#5b6a5a] rounded-lg text-white/70">
             <ArrowLeft size={20} />
           </Link>
-          <Link to="/" className="hidden md:inline-flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-lg mb-6 transition-colors mt-4">
+          <Link to="/" className="hidden md:inline-flex items-center gap-2 text-sm font-medium text-white/60 hover:text-white bg-[#5b6a5a] hover:bg-[#6b7a6a] px-3 py-1.5 rounded-lg mb-6 transition-colors mt-4">
             <ArrowLeft size={16} /> Volver al Inicio
           </Link>
         </div>
         <nav className="flex-1 px-4 pb-4 md:space-y-2 flex flex-row md:flex-col gap-2 overflow-x-auto hide-scrollbar">
-          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 bg-slate-800 text-white px-4 py-2 md:py-3 rounded-lg font-medium whitespace-nowrap">
-            <BarChart3 size={18} className="text-[#FF8C00] md:w-5 md:h-5"/> <span className="hidden sm:inline md:inline">Métricas</span>
+          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 bg-[#5b6a5a] text-white px-4 py-2 md:py-3 rounded-lg font-medium whitespace-nowrap">
+            <BarChart3 size={18} className="text-[#c5a55a] md:w-5 md:h-5"/> <span className="hidden sm:inline md:inline">Métricas</span>
           </button>
-          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 text-slate-400 hover:text-white bg-slate-800/50 md:bg-transparent px-4 py-2 md:py-3 rounded-lg font-medium transition-colors whitespace-nowrap">
+          <button className="flex-1 md:w-full flex items-center justify-center md:justify-start gap-2 text-white/60 hover:text-white bg-[#5b6a5a]/50 md:bg-transparent px-4 py-2 md:py-3 rounded-lg font-medium transition-colors whitespace-nowrap">
             <PackageSearch size={18} className="md:w-5 md:h-5" /> <span className="hidden sm:inline md:inline">Inventario</span>
           </button>
         </nav>
@@ -76,7 +76,7 @@ export default function AdminApp() {
               <Link to="/kitchen" target="_blank" className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-white border border-gray-200 text-gray-700 px-3 md:px-4 py-2 rounded-lg hover:bg-gray-50 shadow-sm transition-colors text-xs md:text-sm font-bold">
                 <ExternalLink size={16} /> <span className="hidden xs:inline">Abrir KDS</span><span className="xs:hidden">KDS</span>
               </Link>
-              <Link to="/mesa/1" target="_blank" className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-white border border-orange-200 text-[#FF8C00] px-3 md:px-4 py-2 rounded-lg hover:bg-orange-50 shadow-sm transition-colors text-xs md:text-sm font-bold">
+              <Link to="/mesa/1" target="_blank" className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-white border border-[#5b6a5a]/20 text-[#5b6a5a] px-3 md:px-4 py-2 rounded-lg hover:bg-[#e8ece7] shadow-sm transition-colors text-xs md:text-sm font-bold">
                 <ExternalLink size={16} /> <span className="hidden xs:inline">Abrir Mesa</span><span className="xs:hidden">Mesa</span>
               </Link>
             </div>
@@ -84,8 +84,8 @@ export default function AdminApp() {
 
           {/* Metrics KPIs */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center gap-4">
-              <div className="w-14 h-14 bg-orange-100 text-[#FF8C00] flex items-center justify-center rounded-xl">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+              <div className="w-14 h-14 bg-[#f5f0e0] text-[#c5a55a] flex items-center justify-center rounded-xl">
                 <TrendingUp size={28} />
               </div>
               <div>
@@ -93,8 +93,8 @@ export default function AdminApp() {
                 <p className="text-3xl font-bold font-heading text-slate-800">€{totalIngresos.toFixed(2)}</p>
               </div>
             </div>
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center gap-4">
-              <div className="w-14 h-14 bg-blue-100 text-blue-600 flex items-center justify-center rounded-xl">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+              <div className="w-14 h-14 bg-blue-50 text-blue-600 flex items-center justify-center rounded-xl">
                 <BarChart3 size={28} />
               </div>
               <div>
@@ -102,8 +102,8 @@ export default function AdminApp() {
                 <p className="text-3xl font-bold font-heading text-slate-800">{totalPedidos}</p>
               </div>
             </div>
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center gap-4">
-              <div className="w-14 h-14 bg-green-100 text-green-600 flex items-center justify-center rounded-xl">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+              <div className="w-14 h-14 bg-green-50 text-green-600 flex items-center justify-center rounded-xl">
                 <Users size={28} />
               </div>
               <div>
@@ -115,7 +115,7 @@ export default function AdminApp() {
 
           <div className="grid grid-cols-1 xl:grid-cols-3 gap-8">
             {/* Inventario Control */}
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 xl:col-span-2">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 xl:col-span-2">
               <div className="flex justify-between items-center mb-6">
                 <h3 className="text-xl font-bold font-heading text-slate-800 flex items-center gap-2">
                   <PackageX className="text-slate-400" />
@@ -156,7 +156,7 @@ export default function AdminApp() {
                         <td className="py-3 text-right pr-4">
                           <button
                             onClick={() => toggleDisponibilidad(product.id)}
-                            className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-[#FF8C00] focus:ring-offset-2 ${product.disponible ? 'bg-green-500' : 'bg-gray-300'}`}
+                            className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-[#5b6a5a] focus:ring-offset-2 ${product.disponible ? 'bg-green-500' : 'bg-gray-300'}`}
                           >
                             <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${product.disponible ? 'translate-x-6' : 'translate-x-1'}`} />
                           </button>
@@ -169,9 +169,9 @@ export default function AdminApp() {
             </div>
 
             {/* Top Ventas */}
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full">
+            <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col h-full">
               <h3 className="text-xl font-bold font-heading text-slate-800 mb-6 flex items-center gap-2">
-                <TrendingUp className="text-[#FF8C00]" />
+                <TrendingUp className="text-[#c5a55a]" />
                 Top Ventas Hoy
               </h3>
               
@@ -192,7 +192,7 @@ export default function AdminApp() {
                       </div>
                       <div className="flex-1">
                         <h4 className="font-bold text-slate-800 leading-tight">{item.product!.nombre}</h4>
-                        <p className="text-sm text-[#FF8C00] font-medium">{item.cantidad} unidades</p>
+                        <p className="text-sm text-[#5b6a5a] font-medium">{item.cantidad} unidades</p>
                       </div>
                     </div>
                   ))}

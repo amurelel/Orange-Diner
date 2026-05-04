@@ -21,13 +21,13 @@ const getUrgencyLevel = (creado_at: number, now: number) => {
 
 const UrgencyColors = {
   high: 'bg-red-50 border-red-200 shadow-red-500/20',
-  medium: 'bg-orange-50 border-orange-200 shadow-orange-500/20',
+  medium: 'bg-[#f5f0e0] border-[#c5a55a]/30 shadow-[#c5a55a]/20',
   low: 'bg-green-50 border-green-200 shadow-green-500/20',
 };
 
 const UrgencyHeaderColors = {
   high: 'bg-red-500 text-white',
-  medium: 'bg-orange-500 text-white',
+  medium: 'bg-[#c5a55a] text-white',
   low: 'bg-green-500 text-white',
 };
 
@@ -99,12 +99,12 @@ export default function KitchenApp() {
 
   return (
     <div className="min-h-screen bg-gray-100 flex flex-col font-sans">
-      <header className="bg-slate-800 text-white p-4 flex flex-col md:flex-row justify-between items-center shadow-md gap-4">
+      <header className="bg-[#4a5a49] text-white p-4 flex flex-col md:flex-row justify-between items-center shadow-md gap-4">
         <div className="flex items-center gap-4 w-full md:w-auto">
-          <Link to="/" className="p-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors flex items-center justify-center text-slate-300 hover:text-white" title="Volver al inicio">
+          <Link to="/" className="p-2 bg-[#5b6a5a] hover:bg-[#6b7a6a] rounded-lg transition-colors flex items-center justify-center text-white/70 hover:text-white" title="Volver al inicio">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
           </Link>
-          <h1 className="text-xl md:text-2xl font-bold font-heading text-[#FF8C00]">Monitor de Cocina</h1>
+          <h1 className="text-xl md:text-2xl font-bold font-heading text-[#c5a55a]">Monitor de Cocina</h1>
         </div>
         <div className="flex gap-4 md:gap-6 w-full md:w-auto justify-between md:justify-end overflow-x-auto whitespace-nowrap text-sm">
           <div className="flex items-center gap-2">
@@ -112,7 +112,7 @@ export default function KitchenApp() {
             <span className="text-sm">En tiempo (&lt;8m)</span>
           </div>
           <div className="flex items-center gap-2">
-            <span className="w-4 h-4 rounded-full bg-orange-500"></span>
+            <span className="w-4 h-4 rounded-full bg-[#c5a55a]"></span>
             <span className="text-sm">Atención (&gt;8m)</span>
           </div>
           <div className="flex items-center gap-2">
@@ -126,7 +126,7 @@ export default function KitchenApp() {
         {/* Column: Pedidos Entrantes / En Preparación */}
         <section className="flex-[3] flex flex-col bg-gray-200/50 rounded-2xl p-4 min-h-[400px]">
           <h2 className="text-lg md:text-xl font-bold mb-4 flex items-center gap-2 text-slate-700">
-            <Flame className="text-[#FF8C00]" /> 
+            <Flame className="text-[#c5a55a]" /> 
             Pedidos Activos ({activeOrders.length})
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 lg:overflow-y-auto pr-0 lg:pr-2 content-start">
